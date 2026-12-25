@@ -13,7 +13,7 @@
     "minimum-stability": "RC",
     "require": {
         "php": "^8.0",
-        "codeception/codeception": "^5.0"
+        "codeception/codeception": "^5.0 || ^6.0"
     },
     "autoload":{
         "classmap": ["src/"],
